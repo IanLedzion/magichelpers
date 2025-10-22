@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns="http://schemas.axidia.com/2017/12/UserSettings" xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://schemas.axidia.com/2017/12/UserSettings" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xs:element name="UserSettings">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="ReleaseInfo" type="xs:string"/>
+				<xs:element name="ActiveSettingsSetName" type="xs:string"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>
